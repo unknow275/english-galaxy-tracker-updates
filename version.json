@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apkUrl": "https://github.com/unknow275/english-galaxy-tracker-updates/releases/download/v1.3/app-debug.apk",
-  "notes": "المسح الفوري + إصلاح توقف التطبيق عند الفتح"
+  "versionCode": 5,
+  "versionName": "1.4",
+  "apkUrl": "https://github.com/unknow275/english-galaxy-tracker-updates/releases/download/v1.4/app-debug.apk",
+  "notes": "قائمة Exceptions جديدة: صفوف مدمجة + بحث + تأكيد قبل المسح"
 }
