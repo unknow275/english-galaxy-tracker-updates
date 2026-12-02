@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apkUrl": "https://github.com/unknow275/english-galaxy-tracker-updates/releases/download/v1.5/app-debug.apk",
-  "notes": "قائمة Exceptions جديدة: صفوف مدمجة + بحث + تأكيد قبل المسح"
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://github.com/unknow275/english-galaxy-tracker-updates/releases/download/v1.6/app-debug.apk",
+  "notes": "جديدة: الخصم والدفع في خطوة واحدة + علامة الخصم في السجل والتفاصيل + أي مجموع خصم بيتقبل"
 }
