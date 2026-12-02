@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "apkUrl": "https://github.com/unknow275/english-galaxy-tracker-updates/releases/download/v1.6/app-debug.apk",
-  "notes": "جديدة: الخصم والدفع في خطوة واحدة + علامة الخصم في السجل والتفاصيل + أي مجموع خصم بيتقبل"
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apkUrl": "https://github.com/unknow275/english-galaxy-tracker-updates/releases/download/v1.7/app-debug.apk",
+  "notes": "جديدة: إلغاء الدفع (Undo) بيرجّع الخصم كمان — لو لغيت دفع فيه خصم ومابقاش للطالب أي دفعات بخصم، سعره وعلامة الخصم بيرجعوا لسعر المجموعة"
 }
