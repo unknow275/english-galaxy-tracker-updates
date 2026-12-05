@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "apkUrl": "https://github.com/unknow275/english-galaxy-tracker-updates/releases/download/v1.8/app-debug.apk",
-  "notes": "جديدة: أيقونات صفرا جديدة لشريط التنقل السفلي (Groups وOverdue وPaid وSearch) بنفس هوية Paid."
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apkUrl": "https://github.com/unknow275/english-galaxy-tracker-updates/releases/download/v1.9/app-debug.apk",
+  "notes": "جديدة: تصميم زجاجي جديد بالكامل، شريط تنقل عائم، كبسولة كوت يومية، وتنظيم صفحة الدفع."
 }
