@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apkUrl": "https://github.com/unknow275/english-galaxy-tracker-updates/releases/download/v1.7/app-debug.apk",
-  "notes": "جديدة: إلغاء الدفع (Undo) بيرجّع الخصم كمان — لو لغيت دفع فيه خصم ومابقاش للطالب أي دفعات بخصم، سعره وعلامة الخصم بيرجعوا لسعر المجموعة"
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apkUrl": "https://github.com/unknow275/english-galaxy-tracker-updates/releases/download/v1.8/app-debug.apk",
+  "notes": "جديدة: أيقونات صفرا جديدة لشريط التنقل السفلي (Groups وOverdue وPaid وSearch) بنفس هوية Paid."
 }
